@@ -1,0 +1,4 @@
+- [YDN-DB: HTML5 Javascript database library for IndexedDB](http://www.braveterry.com/2014/02/07/ydn-db-html5-javascript-database-library-for-indexeddb/)
+- [HTML5 Web Storage, IndexedDB and File System](https://app.pluralsight.com/courses/html5-web-storage-indexeddb-file-system)
+- [Class ydn.db.Storage](https://dev.yathit.com/api/ydn/db/storage.html)
+- [indexeddb-example](http://pavelpat.github.io/indexeddb-example/)
